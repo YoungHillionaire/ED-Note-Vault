@@ -300,7 +300,7 @@ const TEMPLATES = [
     "mdm": "In view of the patient's age, history of dyslipidemia and hypertension, and presenting epigastric pain, the possibility of atypical acute coronary syndrome (ACS) was explained.\n\nECG and cardiac enzymes were strongly recommended; however, the patient firmly refused despite being informed of the potential risks, including missed ACS and serious complications.\n\nThe patient stated that she would reconsider the investigations if the pain did not resolve.",
     "discharge": ""
   }
-]  ,
+,
   {
     "category": "Trauma",
     "title": "Animal Bite",
