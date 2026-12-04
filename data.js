@@ -177,7 +177,6 @@ const TEMPLATES = [
     "discharge": "Feels better.\n\nAnalgesia and headache management plan explained.\n\nSafety ER return instructions explained including sudden severe thunderclap headache, worst headache of life, fever, neck stiffness, confusion, seizure, weakness, numbness, visual loss, speech disturbance, syncope, worsening or persistent headache, or any other concerns.\n\nFollow up with primary care/neurology as appropriate.\n\nCT HEAD REFUSAL / AMA\nPatient refused CT head despite medical advice. Risk of missed intracranial pathology, clinical deterioration, permanent disability, and other serious complications explained.\nPatient verbalized understanding of the risks and elected to leave against medical advice.\nAdvised to return immediately for worsening/persistent headache, vomiting, new neurological symptoms, seizure, loss of consciousness, or any other concern.",
     "insurance": "CT HEAD / BRAIN — INSURANCE / IMAGING JUSTIFICATION\n\nPatient presenting with a new-onset headache with progressive worsening and inadequate response to analgesia.\n\nCT brain is clinically indicated to exclude acute intracranial pathology, including intracranial hemorrhage, mass effect, or space-occupying lesion, despite a currently normal neurological examination.\n\nImaging is required to identify or exclude a secondary intracranial cause and guide further management and disposition."
   },
-,
   {
     "category": "Neuro",
     "title": "Syncope / Near Syncope",
