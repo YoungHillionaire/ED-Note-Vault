@@ -3,33 +3,55 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Searchable emergency department documentation templates." />
   <title>ED Note Vault</title>
-  <link rel="stylesheet" href="styles.css?v=20261201-1" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🩺</text></svg>" />
+  <link rel="stylesheet" href="assets/styles.css?v=2" />
 </head>
 <body>
 <header>
   <div class="hero">
     <div>
       <h1>ED Note Vault</h1>
-      <p>ED templates by system: History, Examination, MDM/DDx and Discharge notes.</p>
+      <p>Emergency department note templates — history, examination, MDM, procedure and disposition.</p>
     </div>
-    <button id="themeToggle" title="Toggle theme">☀️</button>
+    <div class="hero-actions">
+      <button id="settingsToggle" title="Settings" aria-label="Settings">⚙️</button>
+      <button id="themeToggle" title="Toggle theme" aria-label="Toggle dark mode">☀️</button>
+    </div>
+  </div>
+  <div id="settings" class="settings" hidden>
+    <label for="doctorName">Your name for handover notes</label>
+    <input id="doctorName" type="text" placeholder="Dr. ______" autocomplete="off" />
+    <span class="hint">Saved in this browser only.</span>
+    <button id="exportAll" title="Download every template as a Markdown file">Export all templates</button>
   </div>
   <div class="search-wrap">
-    <input id="search" type="search" placeholder="Search templates..." />
+    <input id="search" type="search" placeholder="Search: chest pain, LAMA, CT…" aria-label="Search templates" />
     <button id="clearSearch">Clear</button>
   </div>
-  <div id="categoryGrid"></div>
+  <nav id="categoryGrid" aria-label="Categories"></nav>
 </header>
 <main>
   <section class="notice">
-    <strong>Use safely:</strong> Copy, paste, then edit every note to match the actual patient, your real exam, investigations, local policy and specialist advice.
+    <strong>Use safely:</strong> templates default to normal findings. Edit every line to match the actual patient, your own examination, results and local policy before saving. Never enter patient-identifiable information here.
   </section>
-  <div id="summary"></div>
+  <div id="summary" aria-live="polite"></div>
   <section id="results"></section>
 </main>
-<script src="data.js?v=20261201-1"></script>
-<script src="migraine.js?v=20261201-1"></script>
-<script src="app.js?v=20261201-1"></script>
+
+<script src="templates/registry.js?v=2"></script>
+<script src="templates/ent.js?v=2"></script>
+<script src="templates/cardiovascular.js?v=2"></script>
+<script src="templates/gi.js?v=2"></script>
+<script src="templates/genitourinary.js?v=2"></script>
+<script src="templates/obgyn.js?v=2"></script>
+<script src="templates/neuro.js?v=2"></script>
+<script src="templates/msk.js?v=2"></script>
+<script src="templates/trauma.js?v=2"></script>
+<script src="templates/allergy.js?v=2"></script>
+<script src="templates/handover.js?v=2"></script>
+<script src="templates/medicolegal.js?v=2"></script>
+<script src="assets/app.js?v=2"></script>
 </body>
 </html>
