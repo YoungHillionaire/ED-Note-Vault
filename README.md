@@ -25,11 +25,10 @@ It is a static web page: no server, no accounts, no data leaves the browser.
 
 ## Templates
 
-36 templates across 12 categories:
+35 templates across 11 categories:
 
 | Category | Templates |
 |---|---|
-| General | General examination (head-to-toe) |
 | ENT | URTI · Ear foreign body removal |
 | Cardiovascular | Chest pain · Suspected DVT · Syncope |
 | GI | Gastroenteritis · Abdominal pain · Epigastric pain · Anal fissure |
