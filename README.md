@@ -21,6 +21,7 @@ It is a static web page: no server, no accounts, no data leaves the browser.
 | `___` | Fill in |
 | `a / b / c` | Choose one, delete the rest |
 | Normal findings | Templates default to a normal examination — change what you did not find or did not examine |
+| Exam order | General → Vitals → HEENT → Neck → Chest → CVS → Abdomen → CNS → Extremities → Skin, with the presenting system in detail. Local and procedure templates (wounds, foreign bodies, fissure, limb injury) stay focused; trauma and anaphylaxis use ABCDE |
 
 ## Templates
 

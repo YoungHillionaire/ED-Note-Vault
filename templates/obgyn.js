@@ -18,11 +18,14 @@ EDNV.add("OB/GYN", [
 
       No syncope, shoulder-tip pain, heavy vaginal bleeding, dyspareunia or bowel symptoms.`,
     exam: `
-      Alert and oriented, not in distress. GCS 15/15.
+      General: conscious, alert, oriented ×3, not in distress. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___%.
-
+      HEENT: no pallor, mucous membranes moist.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
       Abdomen: soft, tender in the ___, no guarding or rebound, no masses, no RIF tenderness.
-      Pelvic examination (chaperone ___ present): not performed / no cervical motion tenderness, no adnexal tenderness or mass, no abnormal discharge or bleeding.`,
+      Pelvic examination (chaperone ___ present): not performed / no cervical motion tenderness, no adnexal tenderness or mass, no abnormal discharge or bleeding.
+      CNS: no focal deficit.`,
     mdm: `
       Acute lower abdominal pain in a woman of reproductive age.
       Differentials considered: ectopic pregnancy, ovarian torsion, ruptured / hemorrhagic ovarian cyst, PID / tubo-ovarian abscess, appendicitis, UTI, renal colic.
@@ -66,9 +69,11 @@ EDNV.add("OB/GYN", [
 
       No fever, abnormal discharge, dyspareunia, intermenstrual or post-coital bleeding, heavy bleeding with clots, syncope or shoulder-tip pain.`,
     exam: `
-      Alert and oriented, not in distress. GCS 15/15.
+      General: conscious, alert, oriented ×3, not in distress. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___.
-
+      HEENT: no pallor.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
       Abdomen: soft, mild suprapubic tenderness, no guarding or rebound, no masses.
       Pelvic examination: not indicated / findings ___.`,
     mdm: `

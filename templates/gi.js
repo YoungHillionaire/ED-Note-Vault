@@ -19,12 +19,15 @@ EDNV.add("GI", [
 
       No severe or localized abdominal pain, chest pain, urinary symptoms or headache.`,
     exam: `
-      Alert and oriented, not in distress. GCS 15/15.
+      General: conscious, alert, oriented ×3, not in distress. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___%. Capillary glucose ___ mmol/L.
-
-      Hydration: mucous membranes moist / dry, capillary refill < 2 s.
+      HEENT: mucous membranes moist / dry, eyes not sunken, no icterus.
+      Neck: supple.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur. Capillary refill < 2 s.
       Abdomen: soft, mild diffuse tenderness / non-tender, no guarding or rebound, no localized RIF tenderness, bowel sounds active.
-      Chest: clear. CVS: S1 + S2, no murmur.`,
+      CNS: no focal deficit, no neck stiffness.
+      Skin: normal turgor, no rash.`,
     mdm: `
       Acute gastroenteritis, likely viral, with no / mild / moderate dehydration.
       Differentials considered: appendicitis, bowel obstruction, pancreatitis, biliary disease, inflammatory bowel disease, C. difficile, DKA.
@@ -62,11 +65,15 @@ EDNV.add("GI", [
 
       No hematemesis, melena, rectal bleeding, jaundice, urinary symptoms, chest pain or shortness of breath.`,
     exam: `
-      Alert and oriented, comfortable / in pain. GCS 15/15.
+      General: conscious, alert, oriented ×3, comfortable / in pain. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___%.
-
+      HEENT: no pallor, no icterus, mucous membranes moist.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
       Abdomen: not distended, soft, tender in the ___, no guarding or rebound, Murphy's sign negative, no RIF tenderness, no pulsatile mass, no hernias, bowel sounds present.
-      Chest: clear. CVS: S1 + S2, no murmur.`,
+      CNS: no focal deficit.
+      Extremities: femoral and distal pulses palpable and equal.
+      Skin: no rash, no jaundice.`,
     mdm: `
       Acute abdominal pain, ___ region.
       Differentials considered: appendicitis, biliary colic / cholecystitis, pancreatitis, bowel obstruction, diverticulitis, renal colic, AAA, mesenteric ischemia, gynecological causes, ACS.
@@ -103,11 +110,14 @@ EDNV.add("GI", [
 
       No exertional component, shortness of breath, sweating, hematemesis, melena, weight loss, dysphagia or jaundice. Alcohol intake: ___.`,
     exam: `
-      Alert and oriented, not in distress. GCS 15/15.
+      General: conscious, alert, oriented ×3, not in distress. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___%.
-
-      Abdomen: soft, mild epigastric tenderness, no guarding or rebound, Murphy's sign negative, no masses.
-      CVS: S1 + S2, no murmur. Chest: clear.`,
+      HEENT: no pallor, no icterus.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
+      Abdomen: soft, mild epigastric tenderness, no guarding or rebound, Murphy's sign negative, no masses, bowel sounds present.
+      CNS: no focal deficit.
+      Skin: no jaundice.`,
     mdm: `
       Epigastric pain, most likely gastritis / dyspepsia / GERD.
       Differentials considered: ACS, peptic ulcer disease, biliary colic, pancreatitis, aortic pathology.

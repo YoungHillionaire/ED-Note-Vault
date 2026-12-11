@@ -18,14 +18,15 @@ EDNV.add("MSK", [
       No saddle numbness, urinary retention or incontinence, bowel incontinence, sexual dysfunction, bilateral leg symptoms or progressive weakness.
       No fever, weight loss, night pain, history of cancer, IV drug use, steroid use, osteoporosis or significant trauma.`,
     exam: `
-      Alert and oriented, in pain / comfortable. GCS 15/15.
+      General: conscious, alert, oriented ×3, in pain / comfortable. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___.
-
-      Back: paraspinal tenderness over ___, no midline bony tenderness, no step, range of movement limited by pain.
-      Straight leg raise: negative / positive on the right / left at ___°.
-      Lower limbs: power 5/5 bilaterally (hip flexion, knee extension, ankle dorsiflexion, great toe extension, plantarflexion). Sensation intact including saddle area. Knee and ankle reflexes present and symmetrical. Gait normal / antalgic.
-      Bladder scan post-void residual: ___ mL / not indicated.
-      Abdomen: soft, non-tender, no pulsatile mass.`,
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
+      Abdomen: soft, non-tender, no pulsatile mass. Bladder scan post-void residual: ___ mL / not indicated.
+      Back: paraspinal tenderness over ___, no midline bony tenderness, no step, range of movement limited by pain. Straight leg raise: negative / positive on the right / left at ___°.
+      CNS: lower limbs power 5/5 bilaterally (hip flexion, knee extension, ankle dorsiflexion, great toe extension, plantarflexion). Sensation intact including saddle area. Knee and ankle reflexes present and symmetrical. Gait normal / antalgic.
+      Extremities: distal pulses palpable and equal.
+      Skin: no rash over the back.`,
     mdm: `
       Mechanical low back pain / lumbar radiculopathy (sciatica) affecting the right / left ___ nerve root.
       Differentials considered: cauda equina syndrome, spinal infection, vertebral fracture, malignancy, AAA, renal colic, pyelonephritis.
@@ -68,12 +69,14 @@ EDNV.add("MSK", [
 
       No fever, severe or sudden headache, visual disturbance, dizziness, difficulty walking, bladder or bowel symptoms, weight loss or history of cancer.`,
     exam: `
-      Alert and oriented, not in distress. GCS 15/15.
+      General: conscious, alert, oriented ×3, not in distress. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___.
-
+      HEENT: throat normal.
       Neck: no midline tenderness, no step. Right / left paraspinal and trapezius tenderness with spasm. Range of movement reduced by pain, especially rotation to the right / left. No meningism. No neck swelling or lymphadenopathy.
-      Upper limbs: power 5/5, sensation intact, biceps / triceps / supinator reflexes symmetrical.
-      Lower limbs: power 5/5, reflexes normal, plantars flexor. Gait normal.`,
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
+      Abdomen: soft, non-tender.
+      CNS: upper limbs power 5/5, sensation intact, biceps / triceps / supinator reflexes symmetrical. Lower limbs power 5/5, reflexes normal, plantars flexor. Gait normal.`,
     mdm: `
       Acute mechanical neck pain with paraspinal muscle spasm / cervical radiculopathy (___).
       Differentials considered: cervical spine injury, disc herniation, cervical artery dissection, meningitis, deep neck infection, myelopathy, referred cardiac pain.

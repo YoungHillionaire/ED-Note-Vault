@@ -22,13 +22,16 @@ EDNV.add("Cardiovascular", [
 
       No syncope, hemoptysis, unilateral leg swelling, recent surgery or immobilization, or fever.`,
     exam: `
-      Alert and oriented, not in distress. GCS 15/15.
+      General: conscious, alert, oriented ×3, not in distress / in pain, not diaphoretic. GCS 15/15.
       Vitals: HR ___, BP right arm ___/___, left arm ___/___, RR ___, SpO2 ___%, T ___ °C.
-
-      CVS: S1 + S2, no murmur, no rub. JVP not raised. Peripheral pulses palpable and equal.
-      Chest: equal air entry, no added sounds. No chest wall tenderness.
-      Abdomen: soft, non-tender.
-      Legs: no calf swelling or tenderness, no edema.`,
+      HEENT: no pallor, no cyanosis.
+      Neck: JVP not raised, trachea central.
+      Chest: equal expansion and air entry, no added sounds. No chest wall tenderness.
+      CVS: S1 + S2, no murmur, no rub. Peripheral pulses palpable and equal in both arms.
+      Abdomen: soft, non-tender, no pulsatile mass.
+      CNS: no focal deficit.
+      Extremities: no calf swelling or tenderness, no pedal edema.
+      Skin: warm, well perfused, capillary refill < 2 s.`,
     mdm: `
       Acute chest pain. Differentials considered: ACS, PE, aortic dissection, pneumothorax, pericarditis/myocarditis, pneumonia, esophageal and musculoskeletal causes.
 
@@ -75,12 +78,16 @@ EDNV.add("Cardiovascular", [
 
       No trauma. No chest pain, shortness of breath, hemoptysis, palpitations or syncope.`,
     exam: `
-      Alert and oriented, not in distress. GCS 15/15.
+      General: conscious, alert, oriented ×3, not in distress. GCS 15/15.
       Vitals: HR ___, BP ___/___, RR ___, SpO2 ___%, T ___ °C.
-
-      Right / left leg: swollen compared with the other side; calf circumference ___ cm vs ___ cm (10 cm below tibial tuberosity). Pitting edema: yes / no. Calf tenderness / tenderness along the deep veins: yes / no. No erythema, warmth or wound. Collateral superficial veins: yes / no.
-      Distal pulses palpable, capillary refill < 2 s, sensation intact.
-      Chest: equal air entry, no added sounds. CVS: S1 + S2, no murmur.`,
+      HEENT: no pallor, no cyanosis.
+      Neck: JVP not raised.
+      Chest: equal air entry, no added sounds, no pleural rub.
+      CVS: S1 + S2, no murmur.
+      Abdomen: soft, non-tender, no masses.
+      CNS: no focal deficit.
+      Extremities: right / left leg swollen compared with the other side; calf circumference ___ cm vs ___ cm (10 cm below tibial tuberosity). Pitting edema: yes / no. Calf tenderness / tenderness along the deep veins: yes / no. Collateral superficial veins: yes / no. Distal pulses palpable, capillary refill < 2 s, sensation intact.
+      Skin: no erythema, warmth or wound over the leg.`,
     mdm: `
       Acute unilateral leg swelling; concern for DVT.
       Wells DVT score: ___ → DVT likely / unlikely.
@@ -138,15 +145,16 @@ EDNV.add("Cardiovascular", [
       No previous episodes / previous episodes: ___. Family history of sudden cardiac death: no / yes.
       No chest pain, shortness of breath, headache, focal weakness, melena or vaginal bleeding.`,
     exam: `
-      Alert and oriented, back to baseline. GCS 15/15.
+      General: conscious, alert, oriented ×3, back to baseline. GCS 15/15.
       Vitals: HR ___, BP ___/___, RR ___, SpO2 ___%, T ___ °C. Capillary glucose ___ mmol/L.
       Orthostatic BP: lying ___/___ (HR ___), standing at 3 min ___/___ (HR ___).
-
-      CVS: S1 + S2, no murmur (no ejection systolic murmur). Pulse regular.
+      HEENT: no pallor, mucous membranes moist, no tongue bite. No scalp hematoma or laceration.
+      Neck: JVP not raised, no carotid bruit.
       Chest: equal air entry, no added sounds.
-      Abdomen: soft, non-tender.
-      Neuro: no focal deficit, normal speech and gait.
-      Injuries: none / ___.`,
+      CVS: S1 + S2, no murmur (no ejection systolic murmur). Pulse regular.
+      Abdomen: soft, non-tender, no pulsatile mass.
+      CNS: no focal deficit, normal speech and gait.
+      Extremities: no calf swelling or tenderness. Injuries: none / ___.`,
     mdm: `
       Syncope, most likely vasovagal / orthostatic / situational / unclear cause.
       Differentials considered: arrhythmia, structural heart disease, ACS, PE, hemorrhage, seizure, hypoglycemia.

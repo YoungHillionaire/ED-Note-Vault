@@ -21,17 +21,22 @@ EDNV.add("Neuro", [
       No seizure, head injury or loss of consciousness.
       Previous stroke / TIA: no / yes. Risk factors: hypertension / diabetes / dyslipidemia / atrial fibrillation / smoking / IHD.`,
     exam: `
-      GCS ___/15. Vitals: HR ___ (regular / irregular), BP ___/___, RR ___, SpO2 ___%, T ___ °C. Capillary glucose ___ mmol/L.
-
-      Speech: normal / dysarthria / aphasia. Facial symmetry: symmetrical / right / left lower facial weakness.
-      Visual fields: full / ___. Eye movements: full, no nystagmus.
-      Power: right UL ___/5, left UL ___/5, right LL ___/5, left LL ___/5. Pronator drift: none / right / left.
-      Sensation: intact / reduced over ___.
-      Coordination: finger-nose and heel-shin normal / abnormal. Gait: normal / ataxic / not assessed.
-      Plantars: flexor / extensor ___.
-      NIHSS: ___.
-
-      CVS: S1 + S2, no murmur, no carotid bruit. Chest: clear.`,
+      General: GCS ___/15 (E_ V_ M_).
+      Vitals: HR ___ (regular / irregular), BP ___/___, RR ___, SpO2 ___%, T ___ °C. Capillary glucose ___ mmol/L.
+      HEENT: no head injury, no tongue bite.
+      Neck: no carotid bruit, no neck stiffness.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
+      Abdomen: soft, non-tender.
+      CNS:
+        Speech: normal / dysarthria / aphasia. Facial symmetry: symmetrical / right / left lower facial weakness.
+        Visual fields: full / ___. Eye movements: full, no nystagmus.
+        Power: right UL ___/5, left UL ___/5, right LL ___/5, left LL ___/5. Pronator drift: none / right / left.
+        Sensation: intact / reduced over ___.
+        Coordination: finger-nose and heel-shin normal / abnormal. Gait: normal / ataxic / not assessed.
+        Plantars: flexor / extensor ___.
+        NIHSS: ___.
+      Extremities: no calf swelling, no edema.`,
     mdm: `
       Acute focal neurological deficit, concerning for ischemic stroke / TIA. Onset / last known well ___ — within / outside the reperfusion window.
       Mimics considered: hypoglycemia, seizure with post-ictal paresis, migraine with aura, intracranial hemorrhage, tumor, sepsis.
@@ -82,14 +87,18 @@ EDNV.add("Neuro", [
       No saddle numbness, bladder or bowel symptoms, chest pain, palpitations or seizure.
       Risk factors: hypertension / diabetes / dyslipidemia / AF / previous stroke / none.`,
     exam: `
-      Alert and oriented. GCS 15/15.
+      General: conscious, alert, oriented ×3. GCS 15/15.
       Vitals: HR ___, BP ___/___, RR ___, SpO2 ___%. Capillary glucose ___ mmol/L.
-
-      Speech normal, face symmetrical, visual fields full, eye movements normal.
-      Power: right UL ___/5, left UL ___/5, right LL ___/5, left LL ___/5. No pronator drift.
-      Sensation: reduced light touch / pinprick over ___ (dermatomal / nerve territory / hemibody / glove-and-stocking); normal elsewhere.
-      Reflexes: ___. Plantars flexor. Coordination and gait normal.
-      Neck / spine: ___.`,
+      Neck / spine: ___.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
+      Abdomen: soft, non-tender.
+      CNS:
+        Speech normal, face symmetrical, visual fields full, eye movements normal.
+        Power: right UL ___/5, left UL ___/5, right LL ___/5, left LL ___/5. No pronator drift.
+        Sensation: reduced light touch / pinprick over ___ (dermatomal / nerve territory / hemibody / glove-and-stocking); normal elsewhere.
+        Reflexes: ___. Plantars flexor. Coordination and gait normal.
+      Extremities: distal pulses palpable, capillary refill < 2 s.`,
     mdm: `
       Sensory symptoms affecting ___, in a ___ distribution.
       Differentials considered: TIA / stroke, cervical radiculopathy, peripheral nerve entrapment, peripheral neuropathy, hypocalcemia / hypomagnesemia, hyperventilation, migraine aura, multiple sclerosis.
@@ -136,16 +145,19 @@ EDNV.add("Neuro", [
       No headache, neck pain, double vision, slurred speech, facial or limb weakness or numbness, difficulty walking, chest pain, palpitations or syncope.
       Vascular risk factors: ___.`,
     exam: `
-      Alert and oriented, not in distress. GCS 15/15.
+      General: conscious, alert, oriented ×3, not in distress. GCS 15/15.
       Vitals: HR ___, BP ___/___, RR ___, SpO2 ___%, T ___ °C. Capillary glucose ___. Orthostatic BP: ___.
-
-      Eyes: pupils equal and reactive, eye movements full, no diplopia, nystagmus: none / horizontal unidirectional / ___.
-      HINTS (if continuous vertigo with nystagmus): head impulse ___, nystagmus ___, test of skew ___.
-      Dix-Hallpike: positive right / left / negative.
-      Cranial nerves otherwise intact. Power 5/5 all limbs, sensation intact. Finger-nose and heel-shin normal, no dysdiadochokinesia.
-      Gait: normal / unsteady but able to walk unaided / unable. Romberg: ___.
-      Ears: tympanic membranes normal.
-      CVS: S1 + S2, regular. Chest: clear.`,
+      HEENT: tympanic membranes normal. No pallor.
+      Neck: supple, no carotid bruit.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, regular.
+      Abdomen: soft, non-tender.
+      CNS:
+        Pupils equal and reactive, eye movements full, no diplopia, nystagmus: none / horizontal unidirectional / ___.
+        HINTS (if continuous vertigo with nystagmus): head impulse ___, nystagmus ___, test of skew ___.
+        Dix-Hallpike: positive right / left / negative.
+        Cranial nerves otherwise intact. Power 5/5 all limbs, sensation intact. Finger-nose and heel-shin normal, no dysdiadochokinesia.
+        Gait: normal / unsteady but able to walk unaided / unable. Romberg: ___.`,
     mdm: `
       Dizziness, most consistent with BPPV / vestibular neuritis / presyncope / ___.
       Differentials considered: posterior circulation stroke / TIA, cerebellar hemorrhage, vestibular migraine, arrhythmia, anemia, hypoglycemia, dehydration, medication effect.
@@ -197,13 +209,15 @@ EDNV.add("Neuro", [
       No fever, neck stiffness, rash, confusion, seizure, loss of consciousness, focal weakness or numbness, visual loss, jaw claudication, head injury, or exertional onset.
       Pregnant / postpartum: no / not applicable.`,
     exam: `
-      Alert and oriented. GCS 15/15.
+      General: conscious, alert, oriented ×3. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___%.
-
-      No neck stiffness, Kernig's negative. No rash.
-      Pupils equal and reactive. Visual acuity ___. Fundoscopy: no papilledema / not performed.
-      Cranial nerves intact. Power 5/5 all limbs, sensation intact, reflexes symmetrical, plantars flexor. Coordination and gait normal.
-      Temporal arteries non-tender (if over 50). Sinus / dental tenderness: none.`,
+      HEENT: pupils equal and reactive. Visual acuity ___. Fundoscopy: no papilledema / not performed. Temporal arteries non-tender. Sinus / dental tenderness: none.
+      Neck: no neck stiffness, Kernig's negative.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
+      Abdomen: soft, non-tender.
+      CNS: cranial nerves intact. Power 5/5 all limbs, sensation intact, reflexes symmetrical, plantars flexor. Coordination and gait normal.
+      Skin: no rash.`,
     mdm: `
       Acute headache, features most consistent with tension-type / migraine / ___.
       Red flags: none / ___. Ottawa SAH rule: negative / positive.
@@ -252,11 +266,15 @@ EDNV.add("Neuro", [
 
       No sudden onset, fever, neck stiffness, weakness, numbness, speech disturbance, visual loss, seizure or head injury. Not pregnant / postpartum.`,
     exam: `
-      Alert and oriented, in pain / comfortable. GCS 15/15.
+      General: conscious, alert, oriented ×3, in pain / comfortable. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___%.
-
-      No neck stiffness. Pupils equal and reactive. Cranial nerves intact.
-      Power 5/5 all limbs, sensation intact, plantars flexor, coordination and gait normal.`,
+      HEENT: pupils equal and reactive.
+      Neck: no neck stiffness.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
+      Abdomen: soft, non-tender.
+      CNS: cranial nerves intact. Power 5/5 all limbs, sensation intact, plantars flexor, coordination and gait normal.
+      Skin: no rash.`,
     mdm: `
       Acute migraine without / with aura, consistent with the patient's usual pattern.
       Red flags assessed and absent.
