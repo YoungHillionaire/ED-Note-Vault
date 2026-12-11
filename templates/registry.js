@@ -8,6 +8,7 @@
 
   // Order here is the order shown in the app.
   const CATEGORIES = [
+    { name: "General",            color: "#475569" },
     { name: "ENT",                color: "#0891b2" },
     { name: "Cardiovascular",     color: "#dc2626" },
     { name: "GI",                 color: "#ea580c" },
