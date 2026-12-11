@@ -17,14 +17,15 @@ EDNV.add("ENT", [
 
       No shortness of breath, chest pain, wheeze, hemoptysis, ear pain, difficulty swallowing, drooling, voice change, neck swelling, rash, vomiting or diarrhea.`,
     exam: `
-      Alert and oriented, not in distress. GCS 15/15.
+      General: conscious, alert, oriented ×3, not in distress, well-looking. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___% on room air.
-
-      Throat: pharyngeal erythema, no tonsillar exudate, uvula central, no trismus.
-      Neck: no tender cervical lymphadenopathy, no neck swelling.
-      Ears: tympanic membranes normal bilaterally.
+      HEENT: pharyngeal erythema, no tonsillar exudate, uvula central, no trismus. Tympanic membranes normal bilaterally. Mucous membranes moist.
+      Neck: supple, no tender cervical lymphadenopathy, no neck swelling.
       Chest: equal air entry bilaterally, no added sounds, no increased work of breathing.
-      CVS: S1 + S2, no murmur.`,
+      CVS: S1 + S2, no murmur.
+      Abdomen: soft, non-tender, no organomegaly.
+      CNS: no neck stiffness, no focal deficit.
+      Skin: no rash.`,
     mdm: `
       Acute upper respiratory tract infection, likely viral.
       Differentials considered: influenza, COVID-19, streptococcal pharyngitis (Centor ___/4), sinusitis, lower respiratory tract infection.

@@ -19,12 +19,15 @@ EDNV.add("Genitourinary", [
 
       No fever, rigors, reduced urine output, abdominal distension, testicular pain or vaginal bleeding. LMP: ___ / not applicable.`,
     exam: `
-      Alert and oriented, restless / comfortable. GCS 15/15.
+      General: conscious, alert, oriented ×3, restless / comfortable. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___%.
-
+      HEENT: mucous membranes moist, no pallor.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
       Abdomen: soft, no guarding or rebound, no pulsatile mass. Right / left renal angle tenderness.
-      External genitalia (males): normal, no testicular tenderness.
-      CVS: S1 + S2, no murmur. Chest: clear.`,
+      Genitalia (males): normal, no testicular tenderness.
+      CNS: no focal deficit.
+      Extremities: femoral and distal pulses palpable and equal.`,
     mdm: `
       Clinical picture of right / left renal colic.
       Differentials considered: pyelonephritis, AAA, appendicitis, diverticulitis, biliary colic, ectopic pregnancy / ovarian torsion, testicular torsion.
@@ -64,11 +67,14 @@ EDNV.add("Genitourinary", [
 
       No fever, rigors, flank pain, vomiting, vaginal discharge, urethral discharge or new sexual partner.`,
     exam: `
-      Alert and oriented, not in distress. GCS 15/15.
+      General: conscious, alert, oriented ×3, not in distress. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___%.
-
-      Abdomen: soft, mild suprapubic tenderness / non-tender, no guarding.
-      No renal angle tenderness.`,
+      HEENT: mucous membranes moist.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
+      Abdomen: soft, mild suprapubic tenderness / non-tender, no guarding. No renal angle tenderness.
+      CNS: no focal deficit.
+      Skin: no rash.`,
     mdm: `
       Uncomplicated lower urinary tract infection (cystitis).
       Differentials considered: pyelonephritis, urethritis/STI, vaginitis, renal colic.
@@ -102,13 +108,15 @@ EDNV.add("Genitourinary", [
 
       No back pain, saddle numbness, leg weakness, bowel incontinence, fever, dysuria, hematuria or recent surgery.`,
     exam: `
-      Alert and oriented, in pain. GCS 15/15.
+      General: conscious, alert, oriented ×3, in pain. GCS 15/15.
       Vitals: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___%.
-
+      HEENT: mucous membranes moist.
+      Chest: equal air entry, no added sounds.
+      CVS: S1 + S2, no murmur.
       Abdomen: palpable, tender distended bladder. Bladder scan: ___ mL.
-      External genitalia: normal, no phimosis or meatal stenosis.
-      Lower limb neuro: power 5/5, sensation intact including saddle area, reflexes normal.
-      DRE (if done): prostate smooth / enlarged / nodular; anal tone normal.`,
+      Genitalia: normal, no phimosis or meatal stenosis.
+      DRE: prostate smooth / enlarged / nodular; anal tone normal / not performed.
+      CNS: lower limbs power 5/5, sensation intact including saddle area, reflexes normal.`,
     mdm: `
       Acute urinary retention, likely secondary to BPH / ___.
       Differentials / causes considered: urethral stricture, clot retention, drug-induced, constipation, UTI, neurological cause (cauda equina / cord compression — no features).

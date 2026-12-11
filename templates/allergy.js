@@ -19,13 +19,14 @@ EDNV.add("Allergy", [
       No tongue or throat swelling, throat tightness, voice change, difficulty swallowing or breathing, wheeze, dizziness, fainting, abdominal pain or vomiting.
       Previous similar reactions: no / yes.`,
     exam: `
-      Alert and oriented, not in distress. GCS 15/15.
+      General: conscious, alert, oriented ×3, not in distress. GCS 15/15.
       Vitals: HR ___, BP ___/___, RR ___, SpO2 ___%, T ___ °C.
-
-      Skin: blanching urticarial wheals over ___.
-      Airway: no lip, tongue or uvular swelling, no stridor, voice normal.
+      HEENT: no lip, tongue or uvular swelling, no stridor, voice normal.
       Chest: equal air entry, no wheeze.
-      CVS: S1 + S2, no murmur. Abdomen: soft, non-tender.`,
+      CVS: S1 + S2, no murmur.
+      Abdomen: soft, non-tender.
+      CNS: no focal deficit.
+      Skin: blanching urticarial wheals over ___.`,
     mdm: `
       Acute urticaria, likely triggered by ___ / no trigger identified.
       No features of anaphylaxis: airway, breathing and circulation unaffected, no GI symptoms.
