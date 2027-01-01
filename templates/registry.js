@@ -11,6 +11,7 @@
     { name: "ENT",                color: "#0891b2" },
     { name: "Cardiovascular",     color: "#dc2626" },
     { name: "GI",                 color: "#ea580c" },
+    { name: "Hematology",         color: "#9f1239" },
     { name: "Genitourinary",      color: "#9333ea" },
     { name: "OB/GYN",             color: "#db2777" },
     { name: "Neuro",              color: "#2563eb" },
