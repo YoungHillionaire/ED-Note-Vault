@@ -135,6 +135,59 @@ EDNV.add("GI", [
       Patient verbalized understanding.`
   },
   {
+    id: "pancreatitis",
+    title: "Acute Pancreatitis",
+    keywords: "acute pancreatitis epigastric pain radiating to back lipase amylase gallstones alcohol hypertriglyceridemia bisap ercp admission",
+    pearls: [
+      "Diagnosis needs 2 of 3: typical pain, lipase ≥ 3× the upper limit, imaging findings. The lipase level does not predict severity.",
+      "Epigastric pain still gets an ECG. Free air, AAA, mesenteric ischemia, DKA and ectopic pregnancy can all mimic pancreatitis or raise lipase.",
+      "Find the cause: biliary ultrasound, alcohol history, triglycerides, calcium, medications, recent ERCP.",
+      "BISAP, 1 point each: BUN > 25 mg/dL (urea > 8.9 mmol/L), impaired mental status, SIRS ≥ 2, age > 60, pleural effusion. A score ≥ 3 carries higher mortality — consider HDU/ICU.",
+      "Fluids: moderate, goal-directed crystalloid with frequent reassessment. Aggressive fluids cause overload without improving outcome.",
+      "Early CT is for an unclear diagnosis or deterioration; necrosis may not show in the first 72 hours.",
+      "No prophylactic antibiotics. Fever with jaundice or cholestatic LFTs: think cholangitis — antibiotics and urgent ERCP discussion.",
+      "If the patient refuses admission, use the Medicolegal pancreatitis refusal template."
+    ],
+    history: `
+      ___-year-old male / female, medically free / known case of ___. Medications: ___. Allergies: NKDA / ___.
+
+      Presented with ___ hours / days of epigastric / upper abdominal pain, onset sudden / gradual, constant, radiating to the back: yes / no. Severity ___/10.
+      Associated: nausea / vomiting (___ episodes) / fever / anorexia / none. Tolerating oral intake: yes / partially / no.
+      Risk factors: gallstones / alcohol (___) / hypertriglyceridemia / recent ERCP / new medication ___ / previous pancreatitis / none.
+      LMP: ___ / not applicable.
+
+      No chest pain, shortness of breath, jaundice, dark urine, hematemesis, melena or abdominal trauma.`,
+    exam: `
+      General: conscious, alert, oriented ×3, in pain / comfortable. GCS 15/15.
+      Vitals: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___% on room air. Capillary glucose ___ mmol/L.
+      HEENT: no pallor, no icterus, mucous membranes moist / dry.
+      Neck: supple.
+      Chest: equal air entry, no basal crackles or signs of effusion.
+      CVS: S1 + S2, no murmur. Capillary refill < 2 s.
+      Abdomen: not distended, soft, epigastric tenderness, no guarding or rebound, Murphy's sign negative, no pulsatile mass, bowel sounds present.
+      CNS: no focal deficit.
+      Extremities: no edema, distal pulses palpable and equal.
+      Skin: no jaundice, no flank or periumbilical bruising.`,
+    mdm: `
+      Acute pancreatitis, based on: typical pain / lipase ≥ 3× upper limit / imaging findings.
+      Likely cause: gallstones / alcohol / hypertriglyceridemia / medication / not yet identified.
+      Differentials considered: ACS, perforated peptic ulcer, cholecystitis / cholangitis, AAA, mesenteric ischemia, bowel obstruction, DKA, ectopic pregnancy.
+
+      Investigations: lipase ___ (upper limit ___), CBC ___, hematocrit ___, urea ___, creatinine ___, LFT ___, bilirubin ___, calcium ___, triglycerides ___, glucose ___, CRP ___, lactate / VBG ___, β-hCG ___.
+      ECG: ___. Troponin: ___ / not indicated.
+      Biliary ultrasound: ___. CXR: ___. CT: ___ / not indicated.
+
+      Severity: BISAP ___/5. Organ failure: none / respiratory / cardiovascular / renal.
+      Treatment: IV crystalloid ___, analgesia ___, antiemetic ___. Oral intake as tolerated / NPO because ___.
+      Antibiotics: not indicated / ___ for ___.`,
+    disposition: `
+      Reassessed at ___: pain ___/10, HR ___, BP ___/___, SpO2 ___%, urine output ___.
+
+      Diagnosis and need for admission for IV hydration, monitoring and further management explained to the patient / family, who agreed.
+      Discussed with Dr. ___ (surgery / gastroenterology / ICU) at ___.
+      Admitted to ward / HDU / ICU in stable / guarded condition.`
+  },
+  {
     id: "anal-fissure",
     title: "Anal Fissure",
     keywords: "anal fissure constipation rectal pain hard stools perianal pain bright red blood hemorrhoids",

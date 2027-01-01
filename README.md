@@ -25,13 +25,13 @@ It is a static web page: no server, no accounts, no data leaves the browser.
 
 ## Templates
 
-35 templates across 11 categories:
+37 templates across 11 categories:
 
 | Category | Templates |
 |---|---|
 | ENT | URTI · Ear foreign body removal |
 | Cardiovascular | Chest pain · Suspected DVT · Syncope |
-| GI | Gastroenteritis · Abdominal pain · Epigastric pain · Anal fissure |
+| GI | Gastroenteritis · Abdominal pain · Epigastric pain · Acute pancreatitis · Anal fissure |
 | Genitourinary | Renal colic · UTI · Urinary retention with catheterization |
 | OB/GYN | Female lower abdominal / pelvic pain · Dysmenorrhea |
 | Neuro | Stroke / TIA · Numbness / paresthesia · Dizziness / vertigo · Headache · Migraine |
@@ -39,7 +39,7 @@ It is a static web page: no server, no accounts, no data leaves the browser.
 | Trauma & Wounds | Trauma primary/secondary survey · Laceration repair · Extremity injury · Foot puncture / foreign body · Hand foreign body · Animal / human bite |
 | Allergy | Urticaria · Anaphylaxis |
 | Handover | Case received · Case endorsed |
-| Medicolegal | Refusal / LAMA (general) · Epigastric pain refusing ECG/troponin · Pregnancy status before CT · Head injury external CT referral |
+| Medicolegal | Refusal / LAMA (general) · Epigastric pain refusing ECG/troponin · Pancreatitis refusing admission · Pregnancy status before CT · Head injury external CT referral |
 
 ## Project layout
 

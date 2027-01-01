@@ -47,6 +47,37 @@ EDNV.add("Medicolegal", [
       LAMA / refusal form signed / declined to sign.`
   },
   {
+    id: "pancreatitis-refusal-admission",
+    title: "Acute Pancreatitis — Refusal of Admission",
+    keywords: "pancreatitis refusal refused declined admission lama ama dama against medical advice leaving iv hydration necrosis organ failure",
+    pearls: [
+      "Early pancreatitis can look mild and deteriorate over the next 24–72 hours — say this to the patient.",
+      "Assess and document capacity; severe pain, opioids, alcohol or withdrawal can impair it.",
+      "Add the capacity, alternatives and witness block when completed — it strengthens the record.",
+      "Offer what the patient will accept: further ED treatment, analgesia, and an early review with repeat bloods."
+    ],
+    mdm: `
+      Patient informed of the diagnosis of acute pancreatitis and the recommendation for hospital admission for IV hydration, monitoring and further management. Explained the risks of refusing admission, including worsening pancreatitis, pancreatic necrosis, infection, organ failure and potentially life-threatening complications. Despite counselling and recommendation for admission, patient declines admission and wishes to leave against medical advice. Patient verbalizes understanding of the explained risks. Advised to return immediately if symptoms recur or worsen.`,
+    extras: [
+      {
+        label: "Capacity, alternatives and witness",
+        text: `
+          Capacity: patient alert and oriented, understands the information, retains it, weighs the risks and benefits and communicates a clear decision. Not intoxicated. Patient has capacity for this decision.
+          Risk of death explained: yes / no. Reason for refusal: ___.
+          Alternatives offered: ___. Accepted: ___ / none.
+          Family involved: ___ / patient declined. Interpreter: not required / ___.
+          Vitals on leaving: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___%. Pain ___/10.
+          Discharge medications: ___. Review arranged: ___.
+          LAMA form signed / patient declined to sign. Witness: ___. Discussed with senior Dr. ___ / not required.`
+      },
+      {
+        label: "Specific return precautions",
+        text: `
+          Return immediately for: worsening or persistent abdominal pain, repeated vomiting or unable to keep fluids down, fever or chills, yellow skin or eyes, shortness of breath, very little urine, confusion, dizziness or fainting.`
+      }
+    ]
+  },
+  {
     id: "ct-pregnancy-screening",
     title: "Pregnancy Status Before CT — Women of Reproductive Age",
     keywords: "female ct pregnancy radiation beta hcg bhcg pregnancy test before ct imaging consent women of childbearing age lmp",
