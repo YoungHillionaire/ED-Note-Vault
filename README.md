@@ -25,13 +25,14 @@ It is a static web page: no server, no accounts, no data leaves the browser.
 
 ## Templates
 
-38 templates across 11 categories:
+39 templates across 12 categories:
 
 | Category | Templates |
 |---|---|
 | ENT | URTI · Ear foreign body removal |
 | Cardiovascular | Chest pain · Suspected DVT · Syncope |
 | GI | Gastroenteritis · Abdominal pain · Epigastric pain · Acute pancreatitis · Anal fissure |
+| Hematology | Sickle cell vaso-occlusive crisis (VOC) |
 | Genitourinary | Renal colic · UTI · Urinary retention with catheterization |
 | OB/GYN | Female lower abdominal / pelvic pain · Dysmenorrhea |
 | Neuro | Stroke / TIA · Numbness / paresthesia · Dizziness / vertigo · Headache · Migraine |
