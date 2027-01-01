@@ -47,6 +47,43 @@ EDNV.add("Medicolegal", [
       LAMA / refusal form signed / declined to sign.`
   },
   {
+    id: "chest-pain-refusal-workup",
+    title: "Chest Pain — Refusal to Wait for Workup",
+    keywords: "chest pain refusal refused declined wait pending blood results cardiac enzymes troponin ecg cxr chest x-ray workup acs lama ama dama against medical advice leaving",
+    pearls: [
+      "A normal ECG or a single early troponin does not exclude ACS — say this to the patient.",
+      "Name the risks explained, including heart attack and death, and document capacity; use the capacity block when completed.",
+      "Offer what the patient will accept: ECG, one troponin, CXR or a senior review before leaving.",
+      "If blood was already sent, name who will check the results and confirm a working contact number."
+    ],
+    mdm: `
+      Patient advised to remain in ED for pending blood results, cardiac workup and CXR to exclude potentially serious causes of chest pain, including ACS. Patient refused to wait and requested to leave against medical advice.
+      Potential risks, including missed cardiac pathology and clinical deterioration, explained. Patient verbalised understanding and maintained decision to leave. Advised to return immediately if symptoms persist or worsen.`,
+    extras: [
+      {
+        label: "Capacity, alternatives and witness",
+        text: `
+          Capacity: patient alert and oriented, understands the information, retains it, weighs the risks and benefits and communicates a clear decision. Not intoxicated. Patient has capacity for this decision.
+          Risk of heart attack, cardiac arrest and death explained: yes / no. Reason for leaving: ___.
+          Alternatives offered: ___. Accepted: ___ / none.
+          Family involved: ___ / patient declined. Interpreter: not required / ___.
+          ECG at ___: ___ / declined.
+          Vitals on leaving: T ___ °C, HR ___, BP ___/___, RR ___, SpO2 ___%. Pain ___/10.
+          LAMA form signed / patient declined to sign. Witness: ___. Discussed with senior Dr. ___ / not required. Left ED at ___.`
+      },
+      {
+        label: "Pending results follow-up",
+        text: `
+          Results pending on leaving: ___. To be checked by: ___. Patient contact number confirmed: yes / no.`
+      },
+      {
+        label: "Specific return precautions",
+        text: `
+          Return immediately for: chest pain that persists, recurs or worsens, pain spreading to the arm, jaw or back, shortness of breath, sweating, palpitations or fainting. Call an ambulance rather than drive.`
+      }
+    ]
+  },
+  {
     id: "pancreatitis-refusal-admission",
     title: "Acute Pancreatitis — Refusal of Admission",
     keywords: "pancreatitis refusal refused declined admission lama ama dama against medical advice leaving iv hydration necrosis organ failure",
