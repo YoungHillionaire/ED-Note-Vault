@@ -25,7 +25,7 @@ It is a static web page: no server, no accounts, no data leaves the browser.
 
 ## Templates
 
-37 templates across 11 categories:
+38 templates across 11 categories:
 
 | Category | Templates |
 |---|---|
@@ -39,7 +39,7 @@ It is a static web page: no server, no accounts, no data leaves the browser.
 | Trauma & Wounds | Trauma primary/secondary survey · Laceration repair · Extremity injury · Foot puncture / foreign body · Hand foreign body · Animal / human bite |
 | Allergy | Urticaria · Anaphylaxis |
 | Handover | Case received · Case endorsed |
-| Medicolegal | Refusal / LAMA (general) · Epigastric pain refusing ECG/troponin · Pancreatitis refusing admission · Pregnancy status before CT · Head injury external CT referral |
+| Medicolegal | Refusal / LAMA (general) · Epigastric pain refusing ECG/troponin · Chest pain refusing to wait for workup · Pancreatitis refusing admission · Pregnancy status before CT · Head injury external CT referral |
 
 ## Project layout
 
